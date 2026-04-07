@@ -1,0 +1,43 @@
+{
+  "name": "BBE Finance",
+  "short_name": "BBE Finance",
+  "description": "Учёт рабочих смен и заработка BBE GmbH. Работает офлайн.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d0d14",
+  "theme_color": "#0d0d14",
+  "lang": "ru",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Добавить смену",
+      "short_name": "Смена +",
+      "url": "./?action=add",
+      "description": "Быстро добавить рабочую смену",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    }
+  ],
+  "categories": ["finance", "productivity", "utilities"],
+  "prefer_related_applications": false
+}
